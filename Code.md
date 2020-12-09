@@ -1687,34 +1687,68 @@ public void doConnect( )
 ## 8-splashClass
 package libary;
 
-/*
- * To change this license header, choose License Headers in Project Properties.
- * To change this template file, choose Tools | Templates
- * and open the template in the editor.
- */
-import java.util.logging.Level;
-import java.util.logging.Logger;
-import javax.swing.JFrame;
 
-public class splashClass extends JFrame {
+import java.awt.BorderLayout;
+import java.awt.Color;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+import javax.swing.JPanel;
+import javax.swing.JProgressBar;
+import javax.swing.JWindow;
+import javax.swing.SwingUtilities;
+import javax.swing.Timer;
 
-    public static void main(String arg[]) {
-        splashDemo sp = new splashDemo();
-        sp.setVisible(true);
+public class splashClass extends JWindow  {
 
-        for (int i = 0; i <= 100; i++) {
-            try {
-                Thread.sleep(40);
-                sp.load.setText("Loading..." + i);
-                sp.splash.setValue(i);
-                if (i == 100) {
-                    sp.setVisible(false);
-                    new Login().setVisible(false);
-                    new mainInterface().setVisible(true);
-                }
-            } catch (InterruptedException ex) {
-                Logger.getLogger(splashClass.class.getName()).log(Level.SEVERE, null, ex);
-            }
-        }
-    }
+	private static final long serialVersionUID = 1L;
+
+	JPanel p1 = new JPanel();
+	JProgressBar pb = new JProgressBar();
+
+	public splashClass() {
+		p1.setBackground(Color.green);
+		p1.setLayout(new BorderLayout());
+		p1.add(pb, BorderLayout.SOUTH);
+		p1.setFocusable(true);
+		pb.setStringPainted(true);
+		add(p1);
+
+		Timer timer = new Timer(100, new ActionListener() {
+			int i = 0;
+
+			public void actionPerformed(ActionEvent evt) {
+				pb.setValue(i);
+				i++;
+				p1.repaint();
+				if (i == 100) {
+					((Timer) evt.getSource()).stop();
+					dispose();
+                                  // new mainInterface().setVisible(true);
+				}
+                                
+                               
+			}
+                       
+		}
+                );
+                
+		timer.start();
+               
+               
+	}
+
+	public static void main(String[] args) {
+		 
+
+		SwingUtilities.invokeLater(new Runnable() {
+			public void run() {
+				splashClass s = new splashClass();
+				s.setSize(400, 300);
+				s.setLocationRelativeTo(null);
+				s.setVisible(true);
+                                
+			}
+		});
+
+	}
 }

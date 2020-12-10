@@ -31,3 +31,6 @@ in it there are all the functional tasks that the program performs:
 
 ![](https://github.com/atheer123098/Library/blob/main/wiki_images2/imag.png/PHOTO-2020-11-12-22-23-03.jpg)
 
+4-Book Return Interface: 
+An interface for retrieving pseudo-books.
+

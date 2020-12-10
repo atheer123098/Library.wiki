@@ -1,5 +1,6 @@
 1-New Book:
 
+
 An interface to add a book in which the book data is provided.
 
 ![](https://github.com/atheer123098/Library/blob/main/wiki_images35/WhatsApp%20Image%202020-12-10%20at%201.55.33%20AM.jpg)

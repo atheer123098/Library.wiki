@@ -32,11 +32,12 @@ Interface to enter the system(Login).
 6-The main facade:
 
 in it there are all the functional tasks that the program performs: 
+
      - adding a book.
      - printing reports(Statistics).
      - adding a borrower.
      - returning a book.
-     -Borrow a Book.
+     - Borrow a Book.
 
 
 ![](https://github.com/atheer123098/Library/blob/main/wiki_images35/WhatsApp%20Image%202020-12-10%20at%201.54.11%20AM.jpg)

@@ -22,10 +22,14 @@ d. A list of books by author.
 Support for checking the number of books for a borrower before performing the loan.
 ### ### 
 *وصف المشروع*
+
 نظام المكتبة:
+
 مستخدم النظام : صاحب المكتبة.
-يوجد واجهه دخول .
-واجهة splash
+يوجد واجهه دخول
+
+واجهة(splash):
+
 الواجهه الرئيسية:
 محتويات الواجهه الرئيسية:
 1. اضافة كتاب

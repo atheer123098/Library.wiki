@@ -35,3 +35,8 @@ in it there are all the functional tasks that the program performs:
 An interface for retrieving pseudo-books.
 
 ![](https://github.com/atheer123098/Library/blob/main/wiki_images35/WhatsApp%20Image%202020-12-10%20at%201.58.41%20AM.jpg)
+
+5-Statistics interface:
+
+ displays a list of existing books, a list of book borrowers, and a list of late borrowers.
+
